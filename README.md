@@ -24,5 +24,5 @@ Swagger UI: http://localhost:8081/swagger-ui.html
 
 ## Screenshots
 ![Bulk insert](screenshots/post.png)
-![Fetch](screenshots/get.png)
-![Tests](screenshots/tests.png)
+![Fetch](screenshots/Get.png)
+![Tests](screenshots/Tests.png)
